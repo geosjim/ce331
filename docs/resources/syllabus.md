@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Course | CE 331 - Hydrology, 3.0 credits |
-| Class time | M, W, F 11:00 - 11:50 am |
+| Class time | M, W, F 2:00 - 2:50 pm |
 | Location | 234 CB (Clyde Building) |
 | Instructors | Jim Nelson ([jimn@byu.edu](mailto:jimn@byu.edu), 430P EB), Riley Hales ([rchales@byu.edu](mailto:rchales@byu.edu), 375 CB), Pitamber Wagle ([waglep@byu.edu](mailto:waglep@byu.edu)) |
 | Teaching assistant | Ethan Updike ([uethan@byu.edu](mailto:uethan@byu.edu)) |
@@ -49,7 +49,7 @@ In the first half of class we will review the class objectives and the pre-class
 
 I am placing a premium on the pre-class preparation: reviewing the text and responding to the questions carries the same weight as the practice problems themselves. Expect to spend about 1 hour reviewing the materials, responding to the questions, and coming with questions that we can cover during the first half of class, guided by the in-class presentation, which you also have access to as you prepare.
 
-Pre-class preparation is due by **8:00 am the morning of class**, when we will discuss the material, so plan your time accordingly. You are welcome to work ahead, but I don't recommend going too far: the point is not just answering the questions but being prepared in class, so that we can move from understanding the concepts to working practice problems. Doing this makes the problem solving faster and easier to keep current, so that you are prepared for the individual exams on each of the major chapters we cover.
+Pre-class preparation is due by **12:00 pm (noon) on the day of class**, before we discuss the material, so plan your time accordingly. You are welcome to work ahead, but I don't recommend going too far: the point is not just answering the questions but being prepared in class, so that we can move from understanding the concepts to working practice problems. Doing this makes the problem solving faster and easier to keep current, so that you are prepared for the individual exams on each of the major chapters we cover.
 
 ## Homework
 

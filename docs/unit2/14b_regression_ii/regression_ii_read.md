@@ -72,4 +72,4 @@ Name at least two characteristics you expected to see in the equations and did n
 
 Bring your scatter plot from Part 1 and your StreamStats peak-flow report from Part 2 to class. We will put a few of them on the screen and work from them.
 
-Answer in Canvas (quiz "Pre Class: Regression II") by 8:00 am on the day of class. Write your own answer first. If you then use AI to critique or expand your answer, add that after your own answer and disclose it, as described in the course AI policy.
+Answer in Canvas (quiz "Pre Class: Regression II") by 12:00 pm (noon) on the day of class. Write your own answer first. If you then use AI to critique or expand your answer, add that after your own answer and disclose it, as described in the course AI policy.

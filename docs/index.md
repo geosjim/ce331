@@ -6,7 +6,7 @@
 		<p>430P Engineering Building<br>
 		<a href="mailto:jimn@byu.edu">jimn@byu.edu</a><br>
 		801-422-7632 (office)<br>
-		<strong>Lectures</strong>: 234 CB, 11:00 - 11:50 am M-W-F</p>
+		<strong>Lectures</strong>: 234 CB, 2:00 - 2:50 pm M-W-F</p>
 	</div>
 </div>
 
@@ -14,7 +14,7 @@ Welcome to the content repository for **CE 331 - Hydrology**. It holds the pre-c
 
 Each lesson has three parts:
 
-- **Pre-Class** - the reading, the slides and the pre-class questions. Answer the questions in the Canvas quiz by 8:00 am on the day of class.
+- **Pre-Class** - the reading, the slides and the pre-class questions. Answer the questions in the Canvas quiz by 12:00 pm (noon) on the day of class.
 - **In-Class** - the example problems we work together in class, with Excel starter files.
 - **Homework** - the assigned problems, the Excel template and the grading rubric. Submit your work in Canvas.
 

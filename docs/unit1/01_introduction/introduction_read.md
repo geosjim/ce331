@@ -22,7 +22,7 @@ The course tracks water through the hydrologic cycle:
 
 ## How Class Works
 
-**Before class (about 1 hour, due 8:00 am).** Read the assigned text sections, answer the pre-class questions in the Canvas quiz, and bring one question you want us to cover.
+**Before class (about 1 hour, due at noon).** Read the assigned text sections, answer the pre-class questions in the Canvas quiz, and bring one question you want us to cover.
 
 **First half of class (about 20 minutes).** Review the concepts together, discuss the pre-class responses and fill gaps in understanding.
 

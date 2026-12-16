@@ -14,7 +14,7 @@ As soon as you submit, Canvas shows a complete answer for each question. Compare
 
 ## Deadline
 
-Assignments are due at **8:00 am on the day of class** and close at that time. Don't wait until just before class if you can help it: having time to review your answers before class is extremely helpful. Because the purpose is preparation, late submissions are not accepted for credit. You can still submit afterwards to see the complete answers for study.
+Assignments are due at **12:00 pm (noon) on the day of class** and close at that time. Don't wait until just before class if you can help it: having time to review your answers before class is extremely helpful. Because the purpose is preparation, late submissions are not accepted. Instead, the two lowest pre-class scores are dropped, so a missed day or two will not hurt your grade.
 
 ## AI and Honesty
 
