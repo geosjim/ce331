@@ -64,7 +64,7 @@ Homework is generally due at 5:00 pm on the day of the following class. Give suc
 
 Hydrology is part art and part science, so there is sometimes more than one solution, and different assumptions can lead to different answers, including those in the keys the TAs follow. If you believe you made correct assumptions that lead to a different answer, follow up with the TAs or the instructor.
 
-**Late work loses 20% if it is turned in within 24 hours of the due time, and 50% if it is turned in any time after that.** This applies to homework and the term project; pre-class quizzes and exams close at their deadline. If you find yourself getting significantly behind, come and talk with me before it becomes overwhelming, and we will work out the best way to get back on track.
+**Late work loses 20% for each day it is late, down to a minimum of 50% of the earned score.** Canvas counts any part of a day as a full day: work turned in up to a day late keeps 80%, one to two days late keeps 60%, and anything later keeps 50%. This applies to homework and the term project; pre-class quizzes and exams close at their deadline. If you find yourself getting significantly behind, come and talk with me before it becomes overwhelming, and we will work out the best way to get back on track.
 
 ## Grading
 
